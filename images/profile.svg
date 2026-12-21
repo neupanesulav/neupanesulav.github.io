@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" fill="#1b4332" />
+  <circle cx="80" cy="80" r="68" fill="#2d6a4f" stroke="#d8f3dc" stroke-width="4" />
+  <text
+    x="80"
+    y="94"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="48"
+    font-weight="bold"
+    fill="#ffffff"
+  >
+    SN
+  </text>
+</svg>
